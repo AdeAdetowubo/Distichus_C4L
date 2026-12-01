@@ -2,7 +2,7 @@
 
 ## AI-Assisted Development of an Integrated Anolis distichus Research Database
 
-Codes for Life (C4L) — Fall 2026, Track A
+Codes for Life (C4L): Fall 2026, Track A
 
 Adesupo Adetowubo
 Computational and Integrative Biology
@@ -10,7 +10,7 @@ Rutgers University–Camden
 
 ## Project Overview
 
-This project demonstrates the use of AI-assisted software development
+This project demonstrates the use of AI assisted software development
 to construct a quality-controlled, integrated research database for
 an ongoing study of adaptation, signal divergence and speciation
 in Anolis distichus.
