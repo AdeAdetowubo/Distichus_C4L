@@ -1,0 +1,41 @@
+# Operating system files
+.DS_Store
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# R artifacts
+.Rhistory
+.RData
+
+# Research data and databases
+data/
+*.sqlite
+*.sqlite3
+*.db
+*-wal
+*-shm
+*-journal
+*.ProcSpec
+*.npz
+*.clr
+*.xlsx
+*.xls
+*.tsv
+*.csv
+
+# Credentials and private logs
+.env
+.env.*
+*.pem
+*.key
+*.log
+.codex/sessions/
+.codex/attachments/
+
+# Generated outputs
+results/
